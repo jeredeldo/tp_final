@@ -1,0 +1,42 @@
+{
+  "nombre": "Full Body 3 días",
+  "descripcion": "Rutina de iniciación, fuerza básica",
+  "ejercicios": [
+    {
+      "nombre": "Sentadillas",
+      "dia_semana": "Lunes",
+      "series": 4,
+      "repeticiones": 10,
+      "peso": 40,
+      "notas": "Calentar bien antes",
+      "orden": 0
+    },
+    {
+      "nombre": "Press banca",
+      "dia_semana": "Lunes",
+      "series": 4,
+      "repeticiones": 8,
+      "peso": 35,
+      "notas": null,
+      "orden": 1
+    },
+    {
+      "nombre": "Remo con barra",
+      "dia_semana": "Miércoles",
+      "series": 4,
+      "repeticiones": 10,
+      "peso": 30,
+      "notas": "",
+      "orden": 0
+    },
+    {
+      "nombre": "Peso muerto",
+      "dia_semana": "Viernes",
+      "series": 3,
+      "repeticiones": 5,
+      "peso": 60,
+      "notas": "Técnica estricta",
+      "orden": 0
+    }
+  ]
+}
